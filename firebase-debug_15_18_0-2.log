@@ -1,0 +1,264 @@
+[debug] [2026-05-25T10:59:18.169Z] ----------------------------------------------------------------------
+[debug] [2026-05-25T10:59:18.171Z] Command:       /usr/local/bin/node /usr/local/bin/firebase deploy
+[debug] [2026-05-25T10:59:18.171Z] CLI Version:   15.18.0
+[debug] [2026-05-25T10:59:18.171Z] Platform:      darwin
+[debug] [2026-05-25T10:59:18.171Z] Node Version:  v24.13.0
+[debug] [2026-05-25T10:59:18.171Z] Time:          Mon May 25 2026 18:59:18 GMT+0800 (Philippine Standard Time)
+[debug] [2026-05-25T10:59:18.171Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-05-25T10:59:19.092Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-05-25T10:59:19.093Z] > authorizing via signed-in user (USER@google.com)
+[debug] [2026-05-25T10:59:19.093Z] [iam] checking project PROJECT_ID for permissions ["cloudsql.databases.create","cloudsql.databases.update","cloudsql.instances.connect","cloudsql.instances.create","cloudsql.instances.get","cloudsql.instances.list","cloudsql.instances.update","cloudsql.users.create","firebase.projects.get","firebasedataconnect.connectors.create","firebasedataconnect.connectors.delete","firebasedataconnect.connectors.list","firebasedataconnect.connectors.update","firebasedataconnect.operations.get","firebasedataconnect.schemas.create","firebasedataconnect.schemas.delete","firebasedataconnect.schemas.list","firebasedataconnect.schemas.update","firebasedataconnect.services.create","firebasedataconnect.services.delete","firebasedataconnect.services.list","firebasedataconnect.services.update"]
+[debug] [2026-05-25T10:59:19.093Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T10:59:19.093Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T10:59:19.094Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/PROJECT_ID:testIamPermissions [none]
+[debug] [2026-05-25T10:59:19.094Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/PROJECT_ID:testIamPermissions  x-goog-user-project=PROJECT_ID
+[debug] [2026-05-25T10:59:19.094Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/PROJECT_ID:testIamPermissions {"permissions":["cloudsql.databases.create","cloudsql.databases.update","cloudsql.instances.connect","cloudsql.instances.create","cloudsql.instances.get","cloudsql.instances.list","cloudsql.instances.update","cloudsql.users.create","firebase.projects.get","firebasedataconnect.connectors.create","firebasedataconnect.connectors.delete","firebasedataconnect.connectors.list","firebasedataconnect.connectors.update","firebasedataconnect.operations.get","firebasedataconnect.schemas.create","firebasedataconnect.schemas.delete","firebasedataconnect.schemas.list","firebasedataconnect.schemas.update","firebasedataconnect.services.create","firebasedataconnect.services.delete","firebasedataconnect.services.list","firebasedataconnect.services.update"]}
+[debug] [2026-05-25T10:59:20.064Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/PROJECT_ID:testIamPermissions 200
+[debug] [2026-05-25T10:59:20.064Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/PROJECT_ID:testIamPermissions {"permissions":["cloudsql.databases.create","cloudsql.databases.update","cloudsql.instances.connect","cloudsql.instances.create","cloudsql.instances.get","cloudsql.instances.list","cloudsql.instances.update","cloudsql.users.create","firebase.projects.get","firebasedataconnect.connectors.create","firebasedataconnect.connectors.delete","firebasedataconnect.connectors.list","firebasedataconnect.connectors.update","firebasedataconnect.operations.get","firebasedataconnect.schemas.create","firebasedataconnect.schemas.delete","firebasedataconnect.schemas.list","firebasedataconnect.schemas.update","firebasedataconnect.services.create","firebasedataconnect.services.delete","firebasedataconnect.services.list","firebasedataconnect.services.update"]}
+[info] 
+[info] === Deploying to 'PROJECT_ID'...
+[info] 
+[info] i  deploying dataconnect 
+[info] i  dataconnect: ensuring required API firebasedataconnect.googleapis.com is enabled... 
+[info] i  dataconnect: ensuring required API sqladmin.googleapis.com is enabled... 
+[debug] [2026-05-25T10:59:20.089Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T10:59:20.089Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T10:59:20.090Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/PROJECT_ID/billingInfo [none]
+[debug] [2026-05-25T10:59:20.505Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/PROJECT_ID/billingInfo 200
+[debug] [2026-05-25T10:59:20.505Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/PROJECT_ID/billingInfo {"name":"projects/PROJECT_ID/billingInfo","projectId":"PROJECT_ID","billingAccountName":"billingAccounts/01A857-D05C33-736E51","billingEnabled":true}
+[debug] [2026-05-25T10:59:20.506Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T10:59:20.506Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T10:59:20.506Z] >>> [apiv2][query] GET https://mobilesdk-pa.googleapis.com/v1/accessmanagement/tos:getStatus [none]
+[debug] [2026-05-25T10:59:20.824Z] <<< [apiv2][status] GET https://mobilesdk-pa.googleapis.com/v1/accessmanagement/tos:getStatus 200
+[debug] [2026-05-25T10:59:20.824Z] <<< [apiv2][body] GET https://mobilesdk-pa.googleapis.com/v1/accessmanagement/tos:getStatus {"overallStatus":"ACCEPTED","uTosStatus":{"tos":{"id":"firebase","tosId":"FIREBASE_UNIVERSAL"},"status":"ACCEPTED","acceptedVersion":7},"childTosStatus":[{"tos":{"id":"cloud","tosId":"CLOUD_PLATFORM"},"status":"ACCEPTED","acceptedVersion":39},{"tos":{"id":"firebase_b2b","tosId":"FIREBASE_B2B"},"status":"ACCEPTED","acceptedVersion":1},{"tos":{"id":"universal","tosId":"GOOGLE_APIS"},"status":"ACCEPTED","acceptedVersion":6}],"termsUrl":"https://firebase.google.com/terms","perServiceStatus":[{"tosId":"APP_CHECK","serviceStatus":{"tos":{"id":"app_check","tosId":"APP_CHECK"},"status":"ACCEPTED","acceptedVersion":3}},{"tosId":"APP_HOSTING_TOS","serviceStatus":{"tos":{"id":"app_hosting","tosId":"APP_HOSTING_TOS"},"status":"ACCEPTED","acceptedVersion":3}},{"tosId":"FIREBASE_DATA_CONNECT","serviceStatus":{"tos":{"id":"data_connect","tosId":"FIREBASE_DATA_CONNECT"},"status":"ACCEPTED","acceptedVersion":3}},{"tosId":"CORE_APPS","serviceStatus":{"tos":{"id":"core_apps","tosId":"CORE_APPS"},"status":"ACCEPTED","acceptedVersion":1}},{"tosId":"VERTEX_AI_IN_FIREBASE","serviceStatus":{"tos":{"id":"vertex_ai_in_firebase","tosId":"VERTEX_AI_IN_FIREBASE"},"status":"ACCEPTED","acceptedVersion":2}},{"tosId":"FIREBASE_CRASHLYTICS_APP_DISTRIBUTION","serviceStatus":{"tos":{"id":"firebase_crashlytics_app_distribution","tosId":"FIREBASE_CRASHLYTICS_APP_DISTRIBUTION"},"status":"ACCEPTED","acceptedVersion":4}},{"tosId":"GENERATIVE_LANGUAGE","serviceStatus":{"tos":{"id":"generative-language-api","tosId":"GENERATIVE_LANGUAGE"},"status":"ACCEPTED","acceptedVersion":3}}]}
+[debug] [2026-05-25T10:59:20.825Z] defaultcredentials: writing to file /Users/USER/.config/firebase/USER_google_com_application_default_credentials.json
+[debug] [2026-05-25T10:59:22.695Z] I0525 18:59:22.684850   31920 control.go:100] [projects/emulator/locations/emulator/services/test-dc-2 4e59] UpdateResources(): done
+Main schema: sources: schema/schema.gql [94B] 
+Connector "default": sources: example/mutations.gql [222B] example/queries.gql [88B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0525 18:59:22.684850   31920 control.go:100] [projects/emulator/locations/emulator/services/test-dc-2 4e59] UpdateResources(): done\nMain schema: sources: schema/schema.gql [94B] \nConnector \"default\": sources: example/mutations.gql [222B] example/queries.gql [88B] \n"}}
+[info] i  dataconnect: Successfully compiled schema and connectors 
+[debug] [2026-05-25T10:59:22.696Z] {
+  "serviceInfos": [
+    {
+      "serviceName": "projects/PROJECT_ID/locations/us-central1/services/test-dc-2",
+      "sourceDirectory": "/Users/USER/Desktop/firebase-tools/issues/10549/dataconnect",
+      "schemas": [
+        {
+          "name": "projects/PROJECT_ID/locations/us-central1/services/test-dc-2/schemas/main",
+          "datasources": [
+            {
+              "postgresql": {
+                "database": "secure-db",
+                "cloudSql": {
+                  "instance": "projects/PROJECT_ID/locations/us-central1/instances/test-iid"
+                }
+              }
+            }
+          ],
+          "source": {
+            "files": [
+              {
+                "path": "schema.gql",
+                "content": "type Movie @table {\n  id: UUID! @default(expr: \"uuidV4()\")\n  title: String!\n  genre: String\n}\n"
+              }
+            ]
+          }
+        }
+      ],
+      "dataConnectYaml": {
+        "specVersion": "v1",
+        "serviceId": "test-dc-2",
+        "location": "us-central1",
+        "schema": {
+          "source": "./schema",
+          "datasource": {
+            "postgresql": {
+              "database": "secure-db",
+              "cloudSql": {
+                "instanceId": "test-iid"
+              }
+            }
+          }
+        },
+        "connectorDirs": [
+          "./example"
+        ]
+      },
+      "connectorInfo": [
+        {
+          "directory": "/Users/USER/Desktop/firebase-tools/issues/10549/dataconnect/example",
+          "connectorYaml": {
+            "connectorId": "default"
+          },
+          "connector": {
+            "name": "projects/PROJECT_ID/locations/us-central1/services/test-dc-2/connectors/default",
+            "source": {
+              "files": [
+                {
+                  "path": "queries.gql",
+                  "content": "query ListMovies @auth(level: NO_ACCESS) {\n  movies {\n    id\n    title\n    genre\n  }\n}\n\n"
+                },
+                {
+                  "path": "mutations.gql",
+                  "content": "mutation InsertMovie($title: String!, $genre: String!) @auth(level: NO_ACCESS) {\n  movie_insert(data: { title: $title, genre: $genre })\n}\n\nmutation DeleteAllMovies @auth(level: NO_ACCESS) {\n  movie_deleteMany(all: true)\n}\n"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "deploymentMetadata": {
+        "primaryDataSource": {
+          "postgres": {
+            "requiredExtensions": [
+              "uuid-ossp"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "deployStats": {
+    "numBuildErrors": 0,
+    "numBuildWarnings": {},
+    "numServiceCreated": 0,
+    "numServiceDeleted": 0,
+    "numSchemaMigrated": 0,
+    "numConnectorUpdatedBeforeSchema": 0,
+    "numConnectorUpdatedAfterSchema": 0,
+    "numSchemaSkippedDueToPendingCreate": 0,
+    "numSchemaSqlDiffs": 0,
+    "numSchemaInvalidConnectors": 0
+  }
+}
+[debug] [2026-05-25T10:59:22.696Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T10:59:22.696Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T10:59:22.697Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/-/services [none]
+[debug] [2026-05-25T10:59:24.153Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/-/services 200
+[debug] [2026-05-25T10:59:24.153Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/-/services {"services":[{"name":"projects/PROJECT_ID/locations/asia-southeast1/services/ecommerce-app-sid","createTime":"2025-12-05T12:49:08.778777731Z","updateTime":"2025-12-05T12:49:10.155485538Z","uid":"1c5b0489-abb5-49c9-9cf7-76ef7e2dce48","reconciling":false,"etag":"uF7lyNf-UjPyFOWhda4kJNUCX15aMZRln25GUwXvoNY"},{"name":"projects/PROJECT_ID/locations/us-central1/services/test-dc-2","createTime":"2025-08-14T18:05:51.197241989Z","updateTime":"2025-08-14T18:05:52.430942116Z","uid":"e32869c8-1e0e-4d0a-8dec-3238455266d7","reconciling":false,"etag":"SwCvXEdcWV5PVAiOwtLAhKsX-mljdCz0gv_ALn-LzJo"},{"name":"projects/PROJECT_ID/locations/us-east4/services/PROJECT_ID-service","createTime":"2025-12-05T12:47:35.405707733Z","updateTime":"2025-12-05T12:47:36.603229232Z","uid":"ed74840d-6545-40fd-b426-4cd2e5802ece","reconciling":false,"etag":"k9MEUmOFKogSU4W8z4bVYD-TicQBAkiqS9hG9iYetBQ"}]}
+[info] i  dataconnect: Checking for CloudSQL resources... 
+[debug] [2026-05-25T11:00:24.621Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:24.621Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:24.622Z] >>> [apiv2][query] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid [none]
+[debug] [2026-05-25T11:00:25.273Z] <<< [apiv2][status] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid 200
+[debug] [2026-05-25T11:00:25.273Z] <<< [apiv2][body] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid {"kind":"sql#instance","state":"RUNNABLE","databaseVersion":"POSTGRES_16","settings":{"authorizedGaeApplications":[],"tier":"db-f1-micro","kind":"sql#settings","availabilityType":"REGIONAL","pricingPlan":"PER_USE","replicationType":"SYNCHRONOUS","activationPolicy":"ALWAYS","ipConfiguration":{"authorizedNetworks":[],"sslMode":"ALLOW_UNENCRYPTED_AND_ENCRYPTED","ipv4Enabled":true,"requireSsl":false,"enablePrivatePathForGoogleCloudServices":false,"serverCaMode":"GOOGLE_MANAGED_INTERNAL_CA","serverCertificateRotationMode":"SERVER_CERTIFICATE_ROTATION_MODE_UNSPECIFIED"},"locationPreference":{"zone":"us-central1-f","kind":"sql#locationPreference"},"databaseFlags":[{"name":"cloudsql.iam_authentication","value":"on"}],"dataDiskType":"PD_SSD","maintenanceWindow":{"updateTrack":"stable","kind":"sql#maintenanceWindow","hour":0,"day":0},"backupConfiguration":{"startTime":"00:00","kind":"sql#backupConfiguration","location":"us","backupRetentionSettings":{"retentionUnit":"COUNT","retainedBackups":15},"enabled":true,"replicationLogArchivingEnabled":true,"pointInTimeRecoveryEnabled":true,"transactionLogRetentionDays":7,"transactionalLogStorageState":"CLOUD_STORAGE","backupTier":"STANDARD"},"insightsConfig":{},"edition":"ENTERPRISE","connectorEnforcement":"NOT_REQUIRED","settingsVersion":"628","storageAutoResizeLimit":"0","storageAutoResize":true,"dataDiskSizeGb":"250","deletionProtectionEnabled":true,"replicationLagMaxSeconds":31536000,"enableGoogleMlIntegration":false,"retainBackupsOnDelete":false},"etag":"02ac8617f080da890a6014e9646ae621e97c0fce39682af5cae75ec6e91b6cd6","failoverReplica":{"available":true},"ipAddresses":[{"type":"PRIMARY","ipAddress":"34.123.32.67"}],"serverCaCert":{"kind":"sql#sslCert","certSerialNumber":"0","cert":"-----BEGIN CERTIFICATE-----\nMIIDfzCCAmegAwIBAgIBADANBgkqhkiG9w0BAQsFADB3MS0wKwYDVQQuEyQzNTY0\nOTZlNS1mODJjLTQwMWUtOWI4ZS00ODYzMzQ1Mzg5MDAxIzAhBgNVBAMTGkdvb2ds\nZSBDbG91ZCBTUUwgU2VydmVyIENBMRQwEgYDVQQKEwtHb29nbGUsIEluYzELMAkG\nA1UEBhMCVVMwHhcNMjQxMDIxMTg0NDM0WhcNMzQxMDE5MTg0NTM0WjB3MS0wKwYD\nVQQuEyQzNTY0OTZlNS1mODJjLTQwMWUtOWI4ZS00ODYzMzQ1Mzg5MDAxIzAhBgNV\nBAMTGkdvb2dsZSBDbG91ZCBTUUwgU2VydmVyIENBMRQwEgYDVQQKEwtHb29nbGUs\nIEluYzELMAkGA1UEBhMCVVMwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIB\nAQDGFTI77sSmLqaB32O8WUhAnXKZWYM5s5a2lx42p2ObJMshLzjA4C5/mjEmcAPX\nZB8Y6+vOtoYJN/2ALoUrm64AS/XEK8TtzL/qYaBBuTsARvWGAH1Fa0zo1xWmtqDg\ncp/To4p6iMILHk+ZivxxwT7tjLuJm08kgreUxYrCyhV3c/ujL5Lr6IL80mCJw17G\nfJKT2EjQTb5AfqEFKonptEteO2TwUfhf2ZOY6CDFApu9gBzTninEhvUjJHTSZL7p\nwnyYkbiyhYnsIvWIrk7aR+JNlEqs9eNIAchYX8b/S/FDkuhQFJ5HudCNUmodWjI8\nPAEZTF1zv/M8d88cdNJI5EzTAgMBAAGjFjAUMBIGA1UdEwEB/wQIMAYBAf8CAQAw\nDQYJKoZIhvcNAQELBQADggEBAKswsSGMvLZXMNUmuViXCCZyYTzyMwtbu2/60001\nfwxW7UVc30a8HTRHofPV9sOM27qG50U+tFRheWG/zBjzaA3EtXgoXMPnL0Q8rH7S\nzth2bXpdyse3/qIzrPFK37V66+fzUXrgy5+cZBU0HW0c/Qmjj+RIGB1W3xL1hMIj\nlziF4uZ9Sr9S82AwGG4jrF2rORMeEknLnj8cPsvGKLlVTPdpSV4H+3A8kuQcHBuH\n9JgqI0tgi6y4VXOFrCbf6sbM2qny7eZswq2lDi8ZZwh+1umKmn8FVGDGPZvWYKO5\nHoa8JoFtYvnFDhuwZZnwTVh0LCQJkKi498glTw09rLk5YfA=\n-----END CERTIFICATE-----","commonName":"C=US,O=Google\\, Inc,CN=Google Cloud SQL Server CA,dnQualifier=356496e5-f82c-401e-9b8e-486334538900","sha1Fingerprint":"42876efba5396c851ef20b093aa7aa91067f4a54","instance":"test-iid","createTime":"2024-10-21T18:44:34.534Z","expirationTime":"2034-10-19T18:45:34.534Z"},"instanceType":"CLOUD_SQL_INSTANCE","project":"PROJECT_ID","serviceAccountEmailAddress":"pPROJECT_NUMBER-cti784@gcp-sa-cloud-sql.iam.gserviceaccount.com","backendType":"SECOND_GEN","selfLink":"https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid","connectionName":"PROJECT_ID:us-central1:test-iid","name":"test-iid","region":"us-central1","gceZone":"us-central1-f","secondaryGceZone":"us-central1-c","databaseInstalledVersion":"POSTGRES_16_13","maintenanceVersion":"POSTGRES_16_13.R20260319.00_11","createTime":"2024-10-21T18:42:43.112Z","sqlNetworkArchitecture":"NEW_NETWORK_ARCHITECTURE","satisfiesPzi":false,"includeReplicasForMajorVersionUpgrade":false}
+[info] i  dataconnect: Found existing Cloud SQL instance test-iid. 
+[debug] [2026-05-25T11:00:25.274Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:25.274Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:25.274Z] >>> [apiv2][query] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/databases/secure-db [none]
+[debug] [2026-05-25T11:00:25.842Z] <<< [apiv2][status] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/databases/secure-db 200
+[debug] [2026-05-25T11:00:25.842Z] <<< [apiv2][body] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/databases/secure-db {"kind":"sql#database","charset":"UTF8","collation":"en_US.UTF8","etag":"17cd333c64879c363a9da31a8700cdd16b2502fc83880f03d8e937800abf86ab","name":"secure-db","instance":"test-iid","selfLink":"https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/databases/secure-db","project":"PROJECT_ID"}
+[info] i  dataconnect: Found existing Postgres Database secure-db. 
+[debug] [2026-05-25T11:00:25.845Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:25.845Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:25.845Z] >>> [apiv2][query] PATCH https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/services/test-dc-2/connectors/default?allow_missing=true [none]
+[debug] [2026-05-25T11:00:25.845Z] >>> [apiv2][body] PATCH https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/services/test-dc-2/connectors/default?allow_missing=true {"name":"projects/PROJECT_ID/locations/us-central1/services/test-dc-2/connectors/default","source":{"files":[{"path":"queries.gql","content":"query ListMovies @auth(level: NO_ACCESS) {\n  movies {\n    id\n    title\n    genre\n  }\n}\n\n"},{"path":"mutations.gql","content":"mutation InsertMovie($title: String!, $genre: String!) @auth(level: NO_ACCESS) {\n  movie_insert(data: { title: $title, genre: $genre })\n}\n\nmutation DeleteAllMovies @auth(level: NO_ACCESS) {\n  movie_deleteMany(all: true)\n}\n"}]}}
+[debug] [2026-05-25T11:00:27.074Z] <<< [apiv2][status] PATCH https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/services/test-dc-2/connectors/default?allow_missing=true 200
+[debug] [2026-05-25T11:00:27.074Z] <<< [apiv2][body] PATCH https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/services/test-dc-2/connectors/default?allow_missing=true {"name":"projects/PROJECT_ID/locations/us-central1/operations/operation-1779706827042-652a2493aed6d-f46d04ba-99b64665","metadata":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.OperationMetadata","createTime":"2026-05-25T11:00:27.056238526Z","target":"projects/PROJECT_ID/locations/us-central1/services/test-dc-2/connectors/default","verb":"update","requestedCancellation":false,"apiVersion":"v1"},"done":false}
+[debug] [2026-05-25T11:00:27.076Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:27.076Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:27.077Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/operations/operation-1779706827042-652a2493aed6d-f46d04ba-99b64665 [none]
+[debug] [2026-05-25T11:00:27.334Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/operations/operation-1779706827042-652a2493aed6d-f46d04ba-99b64665 200
+[debug] [2026-05-25T11:00:27.334Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/operations/operation-1779706827042-652a2493aed6d-f46d04ba-99b64665 {"name":"projects/PROJECT_ID/locations/us-central1/operations/operation-1779706827042-652a2493aed6d-f46d04ba-99b64665","metadata":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.OperationMetadata","createTime":"2026-05-25T11:00:27.056238526Z","target":"projects/PROJECT_ID/locations/us-central1/services/test-dc-2/connectors/default","verb":"update","requestedCancellation":false,"apiVersion":"v1"},"done":false}
+[debug] [2026-05-25T11:00:27.836Z] [LRO Poller] Retrying task index 0
+[debug] [2026-05-25T11:00:27.837Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:27.838Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:27.838Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/operations/operation-1779706827042-652a2493aed6d-f46d04ba-99b64665 [none]
+[debug] [2026-05-25T11:00:28.063Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/operations/operation-1779706827042-652a2493aed6d-f46d04ba-99b64665 200
+[debug] [2026-05-25T11:00:28.063Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/operations/operation-1779706827042-652a2493aed6d-f46d04ba-99b64665 {"name":"projects/PROJECT_ID/locations/us-central1/operations/operation-1779706827042-652a2493aed6d-f46d04ba-99b64665","metadata":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.OperationMetadata","createTime":"2026-05-25T11:00:27.056238526Z","target":"projects/PROJECT_ID/locations/us-central1/services/test-dc-2/connectors/default","verb":"update","requestedCancellation":false,"apiVersion":"v1"},"done":false}
+[debug] [2026-05-25T11:00:29.065Z] [LRO Poller] Retrying task index 0
+[debug] [2026-05-25T11:00:29.067Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:29.068Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:29.069Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/operations/operation-1779706827042-652a2493aed6d-f46d04ba-99b64665 [none]
+[debug] [2026-05-25T11:00:29.309Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/operations/operation-1779706827042-652a2493aed6d-f46d04ba-99b64665 200
+[debug] [2026-05-25T11:00:29.309Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/operations/operation-1779706827042-652a2493aed6d-f46d04ba-99b64665 {"name":"projects/PROJECT_ID/locations/us-central1/operations/operation-1779706827042-652a2493aed6d-f46d04ba-99b64665","metadata":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.OperationMetadata","createTime":"2026-05-25T11:00:27.056238526Z","endTime":"2026-05-25T11:00:28.226626019Z","target":"projects/PROJECT_ID/locations/us-central1/services/test-dc-2/connectors/default","verb":"update","requestedCancellation":false,"apiVersion":"v1"},"done":true,"response":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.Connector","name":"projects/PROJECT_ID/locations/us-central1/services/test-dc-2/connectors/default","createTime":"2026-05-13T12:09:22.070517212Z","updateTime":"2026-05-25T11:00:27.058091246Z","source":{"files":[{"path":"queries.gql","content":"query ListMovies @auth(level: NO_ACCESS) {\n  movies {\n    id\n    title\n    genre\n  }\n}\n\n"},{"path":"mutations.gql","content":"mutation InsertMovie($title: String!, $genre: String!) @auth(level: NO_ACCESS) {\n  movie_insert(data: { title: $title, genre: $genre })\n}\n\nmutation DeleteAllMovies @auth(level: NO_ACCESS) {\n  movie_deleteMany(all: true)\n}\n"}]},"uid":"c3b0774b-27e0-45d2-998a-69a59bccbf20","reconciling":false,"etag":"TDnxzs4IUx4X65SVugDW-JiAr2EUQa9efITws4ccZHA"}}
+[info] ✔  dataconnect: Deployed connector projects/PROJECT_ID/locations/us-central1/services/test-dc-2/connectors/default 
+[info] i  dataconnect: Generating SQL schema migrations to be compatible... 
+[debug] [2026-05-25T11:00:29.312Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:29.312Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:29.312Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/services/test-dc-2/schemas/main [none]
+[debug] [2026-05-25T11:00:29.564Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/services/test-dc-2/schemas/main 200
+[debug] [2026-05-25T11:00:29.565Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/PROJECT_ID/locations/us-central1/services/test-dc-2/schemas/main {"name":"projects/PROJECT_ID/locations/us-central1/services/test-dc-2/schemas/main","createTime":"2025-08-14T18:13:04.793972772Z","updateTime":"2026-05-25T10:56:08.854694601Z","source":{"files":[{"path":"schema.gql","content":"type Movie @table {\n  id: UUID! @default(expr: \"uuidV4()\")\n  title: String!\n  genre: String\n}\n"}]},"uid":"2b4a30e9-6289-4ce4-8435-46e50662ed37","reconciling":false,"datasources":[{"postgresql":{"database":"secure-db","cloudSql":{"instance":"projects/PROJECT_ID/locations/us-central1/instances/test-iid"},"schemaValidation":"STRICT"}}],"etag":"YkzZRrL82SavKqUt534PHubPvnkn-cXEJ3C4thv10OQ"}
+[debug] [2026-05-25T11:00:29.565Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:29.566Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:29.566Z] >>> [apiv2][query] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid [none]
+[debug] [2026-05-25T11:00:30.145Z] <<< [apiv2][status] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid 200
+[debug] [2026-05-25T11:00:30.145Z] <<< [apiv2][body] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid {"kind":"sql#instance","state":"RUNNABLE","databaseVersion":"POSTGRES_16","settings":{"authorizedGaeApplications":[],"tier":"db-f1-micro","kind":"sql#settings","availabilityType":"REGIONAL","pricingPlan":"PER_USE","replicationType":"SYNCHRONOUS","activationPolicy":"ALWAYS","ipConfiguration":{"authorizedNetworks":[],"sslMode":"ALLOW_UNENCRYPTED_AND_ENCRYPTED","ipv4Enabled":true,"requireSsl":false,"enablePrivatePathForGoogleCloudServices":false,"serverCaMode":"GOOGLE_MANAGED_INTERNAL_CA","serverCertificateRotationMode":"SERVER_CERTIFICATE_ROTATION_MODE_UNSPECIFIED"},"locationPreference":{"zone":"us-central1-f","kind":"sql#locationPreference"},"databaseFlags":[{"name":"cloudsql.iam_authentication","value":"on"}],"dataDiskType":"PD_SSD","maintenanceWindow":{"updateTrack":"stable","kind":"sql#maintenanceWindow","hour":0,"day":0},"backupConfiguration":{"startTime":"00:00","kind":"sql#backupConfiguration","location":"us","backupRetentionSettings":{"retentionUnit":"COUNT","retainedBackups":15},"enabled":true,"replicationLogArchivingEnabled":true,"pointInTimeRecoveryEnabled":true,"transactionLogRetentionDays":7,"transactionalLogStorageState":"CLOUD_STORAGE","backupTier":"STANDARD"},"insightsConfig":{},"edition":"ENTERPRISE","connectorEnforcement":"NOT_REQUIRED","settingsVersion":"628","storageAutoResizeLimit":"0","storageAutoResize":true,"dataDiskSizeGb":"250","deletionProtectionEnabled":true,"replicationLagMaxSeconds":31536000,"enableGoogleMlIntegration":false,"retainBackupsOnDelete":false},"etag":"02ac8617f080da890a6014e9646ae621e97c0fce39682af5cae75ec6e91b6cd6","failoverReplica":{"available":true},"ipAddresses":[{"type":"PRIMARY","ipAddress":"34.123.32.67"}],"serverCaCert":{"kind":"sql#sslCert","certSerialNumber":"0","cert":"-----BEGIN CERTIFICATE-----\nMIIDfzCCAmegAwIBAgIBADANBgkqhkiG9w0BAQsFADB3MS0wKwYDVQQuEyQzNTY0\nOTZlNS1mODJjLTQwMWUtOWI4ZS00ODYzMzQ1Mzg5MDAxIzAhBgNVBAMTGkdvb2ds\nZSBDbG91ZCBTUUwgU2VydmVyIENBMRQwEgYDVQQKEwtHb29nbGUsIEluYzELMAkG\nA1UEBhMCVVMwHhcNMjQxMDIxMTg0NDM0WhcNMzQxMDE5MTg0NTM0WjB3MS0wKwYD\nVQQuEyQzNTY0OTZlNS1mODJjLTQwMWUtOWI4ZS00ODYzMzQ1Mzg5MDAxIzAhBgNV\nBAMTGkdvb2dsZSBDbG91ZCBTUUwgU2VydmVyIENBMRQwEgYDVQQKEwtHb29nbGUs\nIEluYzELMAkGA1UEBhMCVVMwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIB\nAQDGFTI77sSmLqaB32O8WUhAnXKZWYM5s5a2lx42p2ObJMshLzjA4C5/mjEmcAPX\nZB8Y6+vOtoYJN/2ALoUrm64AS/XEK8TtzL/qYaBBuTsARvWGAH1Fa0zo1xWmtqDg\ncp/To4p6iMILHk+ZivxxwT7tjLuJm08kgreUxYrCyhV3c/ujL5Lr6IL80mCJw17G\nfJKT2EjQTb5AfqEFKonptEteO2TwUfhf2ZOY6CDFApu9gBzTninEhvUjJHTSZL7p\nwnyYkbiyhYnsIvWIrk7aR+JNlEqs9eNIAchYX8b/S/FDkuhQFJ5HudCNUmodWjI8\nPAEZTF1zv/M8d88cdNJI5EzTAgMBAAGjFjAUMBIGA1UdEwEB/wQIMAYBAf8CAQAw\nDQYJKoZIhvcNAQELBQADggEBAKswsSGMvLZXMNUmuViXCCZyYTzyMwtbu2/60001\nfwxW7UVc30a8HTRHofPV9sOM27qG50U+tFRheWG/zBjzaA3EtXgoXMPnL0Q8rH7S\nzth2bXpdyse3/qIzrPFK37V66+fzUXrgy5+cZBU0HW0c/Qmjj+RIGB1W3xL1hMIj\nlziF4uZ9Sr9S82AwGG4jrF2rORMeEknLnj8cPsvGKLlVTPdpSV4H+3A8kuQcHBuH\n9JgqI0tgi6y4VXOFrCbf6sbM2qny7eZswq2lDi8ZZwh+1umKmn8FVGDGPZvWYKO5\nHoa8JoFtYvnFDhuwZZnwTVh0LCQJkKi498glTw09rLk5YfA=\n-----END CERTIFICATE-----","commonName":"C=US,O=Google\\, Inc,CN=Google Cloud SQL Server CA,dnQualifier=356496e5-f82c-401e-9b8e-486334538900","sha1Fingerprint":"42876efba5396c851ef20b093aa7aa91067f4a54","instance":"test-iid","createTime":"2024-10-21T18:44:34.534Z","expirationTime":"2034-10-19T18:45:34.534Z"},"instanceType":"CLOUD_SQL_INSTANCE","project":"PROJECT_ID","serviceAccountEmailAddress":"pPROJECT_NUMBER-cti784@gcp-sa-cloud-sql.iam.gserviceaccount.com","backendType":"SECOND_GEN","selfLink":"https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid","connectionName":"PROJECT_ID:us-central1:test-iid","name":"test-iid","region":"us-central1","gceZone":"us-central1-f","secondaryGceZone":"us-central1-c","databaseInstalledVersion":"POSTGRES_16_13","maintenanceVersion":"POSTGRES_16_13.R20260319.00_11","createTime":"2024-10-21T18:42:43.112Z","sqlNetworkArchitecture":"NEW_NETWORK_ARCHITECTURE","satisfiesPzi":false,"includeReplicasForMajorVersionUpgrade":false}
+[debug] [2026-05-25T11:00:30.146Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-05-25T11:00:30.146Z] > authorizing via signed-in user (USER@google.com)
+[debug] [2026-05-25T11:00:30.146Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:30.146Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:30.146Z] >>> [apiv2][query] POST https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/users [none]
+[debug] [2026-05-25T11:00:30.146Z] >>> [apiv2][body] POST https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/users {"name":"USER@google.com","instance":"test-iid","project":"PROJECT_ID","sqlserverUserDetails":{"disabled":false,"serverRoles":["cloudsqlsuperuser"]},"type":"CLOUD_IAM_USER"}
+[debug] [2026-05-25T11:00:30.740Z] <<< [apiv2][status] POST https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/users 200
+[debug] [2026-05-25T11:00:30.741Z] <<< [apiv2][body] POST https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/users {"kind":"sql#operation","targetLink":"https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid","status":"DONE","user":"USER@google.com","insertTime":"2026-05-25T11:00:30.598Z","startTime":"2026-05-25T11:00:30.610Z","endTime":"2026-05-25T11:00:30.718Z","operationType":"CREATE_USER","name":"a30cd149-f2b1-4201-b7b1-3fd800000032","targetId":"test-iid","selfLink":"https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/operations/a30cd149-f2b1-4201-b7b1-3fd800000032","targetProject":"PROJECT_ID"}
+[debug] [2026-05-25T11:00:30.741Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:30.741Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:30.741Z] >>> [apiv2][query] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/operations/a30cd149-f2b1-4201-b7b1-3fd800000032 [none]
+[debug] [2026-05-25T11:00:31.231Z] <<< [apiv2][status] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/operations/a30cd149-f2b1-4201-b7b1-3fd800000032 200
+[debug] [2026-05-25T11:00:31.231Z] <<< [apiv2][body] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/operations/a30cd149-f2b1-4201-b7b1-3fd800000032 {"kind":"sql#operation","targetLink":"https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid","status":"DONE","user":"USER@google.com","insertTime":"2026-05-25T11:00:30.598Z","startTime":"2026-05-25T11:00:30.610Z","endTime":"2026-05-25T11:00:30.718Z","operationType":"CREATE_USER","name":"a30cd149-f2b1-4201-b7b1-3fd800000032","targetId":"test-iid","selfLink":"https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/operations/a30cd149-f2b1-4201-b7b1-3fd800000032","targetProject":"PROJECT_ID"}
+[debug] [2026-05-25T11:00:31.234Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:31.234Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:31.234Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/PROJECT_ID [none]
+[debug] [2026-05-25T11:00:32.264Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/PROJECT_ID 200
+[debug] [2026-05-25T11:00:32.264Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/PROJECT_ID {"projectNumber":"PROJECT_NUMBER","projectId":"PROJECT_ID","lifecycleState":"ACTIVE","name":"PROJECT_NAME","labels":{"firebase":"enabled"},"createTime":"2021-06-03T17:44:59.251Z","parent":{"type":"folder","id":"373165200986"}}
+[debug] [2026-05-25T11:00:32.264Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:32.264Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:32.264Z] >>> [apiv2][query] POST https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/users [none]
+[debug] [2026-05-25T11:00:32.265Z] >>> [apiv2][body] POST https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/users {"name":"service-PROJECT_NUMBER@gcp-sa-firebasedataconnect.iam","instance":"test-iid","project":"PROJECT_ID","sqlserverUserDetails":{"disabled":false,"serverRoles":["cloudsqlsuperuser"]},"type":"CLOUD_IAM_SERVICE_ACCOUNT"}
+[debug] [2026-05-25T11:00:33.040Z] <<< [apiv2][status] POST https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/users 200
+[debug] [2026-05-25T11:00:33.041Z] <<< [apiv2][body] POST https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/users {"kind":"sql#operation","targetLink":"https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid","status":"DONE","user":"USER@google.com","insertTime":"2026-05-25T11:00:32.833Z","startTime":"2026-05-25T11:00:32.844Z","endTime":"2026-05-25T11:00:32.966Z","operationType":"CREATE_USER","name":"5f4e88e7-8e18-411d-a92d-6b3500000032","targetId":"test-iid","selfLink":"https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/operations/5f4e88e7-8e18-411d-a92d-6b3500000032","targetProject":"PROJECT_ID"}
+[debug] [2026-05-25T11:00:33.041Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:33.041Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:33.042Z] >>> [apiv2][query] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/operations/5f4e88e7-8e18-411d-a92d-6b3500000032 [none]
+[debug] [2026-05-25T11:00:33.562Z] <<< [apiv2][status] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/operations/5f4e88e7-8e18-411d-a92d-6b3500000032 200
+[debug] [2026-05-25T11:00:33.562Z] <<< [apiv2][body] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/operations/5f4e88e7-8e18-411d-a92d-6b3500000032 {"kind":"sql#operation","targetLink":"https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid","status":"DONE","user":"USER@google.com","insertTime":"2026-05-25T11:00:32.833Z","startTime":"2026-05-25T11:00:32.844Z","endTime":"2026-05-25T11:00:32.966Z","operationType":"CREATE_USER","name":"5f4e88e7-8e18-411d-a92d-6b3500000032","targetId":"test-iid","selfLink":"https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/operations/5f4e88e7-8e18-411d-a92d-6b3500000032","targetProject":"PROJECT_ID"}
+[debug] [2026-05-25T11:00:33.562Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-05-25T11:00:33.562Z] > authorizing via signed-in user (USER@google.com)
+[debug] [2026-05-25T11:00:33.563Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:33.563Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:33.563Z] >>> [apiv2][query] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid [none]
+[debug] [2026-05-25T11:00:33.989Z] <<< [apiv2][status] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid 200
+[debug] [2026-05-25T11:00:33.990Z] <<< [apiv2][body] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid {"kind":"sql#instance","state":"RUNNABLE","databaseVersion":"POSTGRES_16","settings":{"authorizedGaeApplications":[],"tier":"db-f1-micro","kind":"sql#settings","availabilityType":"REGIONAL","pricingPlan":"PER_USE","replicationType":"SYNCHRONOUS","activationPolicy":"ALWAYS","ipConfiguration":{"authorizedNetworks":[],"sslMode":"ALLOW_UNENCRYPTED_AND_ENCRYPTED","ipv4Enabled":true,"requireSsl":false,"enablePrivatePathForGoogleCloudServices":false,"serverCaMode":"GOOGLE_MANAGED_INTERNAL_CA","serverCertificateRotationMode":"SERVER_CERTIFICATE_ROTATION_MODE_UNSPECIFIED"},"locationPreference":{"zone":"us-central1-f","kind":"sql#locationPreference"},"databaseFlags":[{"name":"cloudsql.iam_authentication","value":"on"}],"dataDiskType":"PD_SSD","maintenanceWindow":{"updateTrack":"stable","kind":"sql#maintenanceWindow","hour":0,"day":0},"backupConfiguration":{"startTime":"00:00","kind":"sql#backupConfiguration","location":"us","backupRetentionSettings":{"retentionUnit":"COUNT","retainedBackups":15},"enabled":true,"replicationLogArchivingEnabled":true,"pointInTimeRecoveryEnabled":true,"transactionLogRetentionDays":7,"transactionalLogStorageState":"CLOUD_STORAGE","backupTier":"STANDARD"},"insightsConfig":{},"edition":"ENTERPRISE","connectorEnforcement":"NOT_REQUIRED","settingsVersion":"628","storageAutoResizeLimit":"0","storageAutoResize":true,"dataDiskSizeGb":"250","deletionProtectionEnabled":true,"replicationLagMaxSeconds":31536000,"enableGoogleMlIntegration":false,"retainBackupsOnDelete":false},"etag":"02ac8617f080da890a6014e9646ae621e97c0fce39682af5cae75ec6e91b6cd6","failoverReplica":{"available":true},"ipAddresses":[{"type":"PRIMARY","ipAddress":"34.123.32.67"}],"serverCaCert":{"kind":"sql#sslCert","certSerialNumber":"0","cert":"-----BEGIN CERTIFICATE-----\nMIIDfzCCAmegAwIBAgIBADANBgkqhkiG9w0BAQsFADB3MS0wKwYDVQQuEyQzNTY0\nOTZlNS1mODJjLTQwMWUtOWI4ZS00ODYzMzQ1Mzg5MDAxIzAhBgNVBAMTGkdvb2ds\nZSBDbG91ZCBTUUwgU2VydmVyIENBMRQwEgYDVQQKEwtHb29nbGUsIEluYzELMAkG\nA1UEBhMCVVMwHhcNMjQxMDIxMTg0NDM0WhcNMzQxMDE5MTg0NTM0WjB3MS0wKwYD\nVQQuEyQzNTY0OTZlNS1mODJjLTQwMWUtOWI4ZS00ODYzMzQ1Mzg5MDAxIzAhBgNV\nBAMTGkdvb2dsZSBDbG91ZCBTUUwgU2VydmVyIENBMRQwEgYDVQQKEwtHb29nbGUs\nIEluYzELMAkGA1UEBhMCVVMwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIB\nAQDGFTI77sSmLqaB32O8WUhAnXKZWYM5s5a2lx42p2ObJMshLzjA4C5/mjEmcAPX\nZB8Y6+vOtoYJN/2ALoUrm64AS/XEK8TtzL/qYaBBuTsARvWGAH1Fa0zo1xWmtqDg\ncp/To4p6iMILHk+ZivxxwT7tjLuJm08kgreUxYrCyhV3c/ujL5Lr6IL80mCJw17G\nfJKT2EjQTb5AfqEFKonptEteO2TwUfhf2ZOY6CDFApu9gBzTninEhvUjJHTSZL7p\nwnyYkbiyhYnsIvWIrk7aR+JNlEqs9eNIAchYX8b/S/FDkuhQFJ5HudCNUmodWjI8\nPAEZTF1zv/M8d88cdNJI5EzTAgMBAAGjFjAUMBIGA1UdEwEB/wQIMAYBAf8CAQAw\nDQYJKoZIhvcNAQELBQADggEBAKswsSGMvLZXMNUmuViXCCZyYTzyMwtbu2/60001\nfwxW7UVc30a8HTRHofPV9sOM27qG50U+tFRheWG/zBjzaA3EtXgoXMPnL0Q8rH7S\nzth2bXpdyse3/qIzrPFK37V66+fzUXrgy5+cZBU0HW0c/Qmjj+RIGB1W3xL1hMIj\nlziF4uZ9Sr9S82AwGG4jrF2rORMeEknLnj8cPsvGKLlVTPdpSV4H+3A8kuQcHBuH\n9JgqI0tgi6y4VXOFrCbf6sbM2qny7eZswq2lDi8ZZwh+1umKmn8FVGDGPZvWYKO5\nHoa8JoFtYvnFDhuwZZnwTVh0LCQJkKi498glTw09rLk5YfA=\n-----END CERTIFICATE-----","commonName":"C=US,O=Google\\, Inc,CN=Google Cloud SQL Server CA,dnQualifier=356496e5-f82c-401e-9b8e-486334538900","sha1Fingerprint":"42876efba5396c851ef20b093aa7aa91067f4a54","instance":"test-iid","createTime":"2024-10-21T18:44:34.534Z","expirationTime":"2034-10-19T18:45:34.534Z"},"instanceType":"CLOUD_SQL_INSTANCE","project":"PROJECT_ID","serviceAccountEmailAddress":"pPROJECT_NUMBER-cti784@gcp-sa-cloud-sql.iam.gserviceaccount.com","backendType":"SECOND_GEN","selfLink":"https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid","connectionName":"PROJECT_ID:us-central1:test-iid","name":"test-iid","region":"us-central1","gceZone":"us-central1-f","secondaryGceZone":"us-central1-c","databaseInstalledVersion":"POSTGRES_16_13","maintenanceVersion":"POSTGRES_16_13.R20260319.00_11","createTime":"2024-10-21T18:42:43.112Z","sqlNetworkArchitecture":"NEW_NETWORK_ARCHITECTURE","satisfiesPzi":false,"includeReplicasForMajorVersionUpgrade":false}
+[debug] [2026-05-25T11:00:33.990Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:33.990Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:33.991Z] >>> [apiv2][query] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/users/USER@google.com [none]
+[debug] [2026-05-25T11:00:34.490Z] <<< [apiv2][status] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/users/USER@google.com 200
+[debug] [2026-05-25T11:00:34.490Z] <<< [apiv2][body] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid/users/USER@google.com {"kind":"sql#user","etag":"5e8298d34e14975830540497b273cee92437634270a7c198be1f203d2324e36e","name":"USER@google.com","host":"","instance":"test-iid","project":"PROJECT_ID","type":"CLOUD_IAM_USER","databaseRoles":["firebaseowner_fdcdb_public","firebaseowner_postgres_public","firebaseowner_secure-db_public"],"iamStatus":"IAM_STATUS_UNSPECIFIED"}
+[debug] [2026-05-25T11:00:34.544Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:34.544Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:34.544Z] >>> [apiv2][query] GET https://sqladmin.googleapis.com/sql/v1beta4/projects/PROJECT_ID/instances/test-iid/connectSettings [none]
+[debug] [2026-05-25T11:00:35.164Z] <<< [apiv2][status] GET https://sqladmin.googleapis.com/sql/v1beta4/projects/PROJECT_ID/instances/test-iid/connectSettings 200
+[debug] [2026-05-25T11:00:35.165Z] <<< [apiv2][body] GET https://sqladmin.googleapis.com/sql/v1beta4/projects/PROJECT_ID/instances/test-iid/connectSettings {"kind":"sql#connectSettings","serverCaCert":{"kind":"sql#sslCert","certSerialNumber":"0","cert":"-----BEGIN CERTIFICATE-----\nMIIDfzCCAmegAwIBAgIBADANBgkqhkiG9w0BAQsFADB3MS0wKwYDVQQuEyQzNTY0\nOTZlNS1mODJjLTQwMWUtOWI4ZS00ODYzMzQ1Mzg5MDAxIzAhBgNVBAMTGkdvb2ds\nZSBDbG91ZCBTUUwgU2VydmVyIENBMRQwEgYDVQQKEwtHb29nbGUsIEluYzELMAkG\nA1UEBhMCVVMwHhcNMjQxMDIxMTg0NDM0WhcNMzQxMDE5MTg0NTM0WjB3MS0wKwYD\nVQQuEyQzNTY0OTZlNS1mODJjLTQwMWUtOWI4ZS00ODYzMzQ1Mzg5MDAxIzAhBgNV\nBAMTGkdvb2dsZSBDbG91ZCBTUUwgU2VydmVyIENBMRQwEgYDVQQKEwtHb29nbGUs\nIEluYzELMAkGA1UEBhMCVVMwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIB\nAQDGFTI77sSmLqaB32O8WUhAnXKZWYM5s5a2lx42p2ObJMshLzjA4C5/mjEmcAPX\nZB8Y6+vOtoYJN/2ALoUrm64AS/XEK8TtzL/qYaBBuTsARvWGAH1Fa0zo1xWmtqDg\ncp/To4p6iMILHk+ZivxxwT7tjLuJm08kgreUxYrCyhV3c/ujL5Lr6IL80mCJw17G\nfJKT2EjQTb5AfqEFKonptEteO2TwUfhf2ZOY6CDFApu9gBzTninEhvUjJHTSZL7p\nwnyYkbiyhYnsIvWIrk7aR+JNlEqs9eNIAchYX8b/S/FDkuhQFJ5HudCNUmodWjI8\nPAEZTF1zv/M8d88cdNJI5EzTAgMBAAGjFjAUMBIGA1UdEwEB/wQIMAYBAf8CAQAw\nDQYJKoZIhvcNAQELBQADggEBAKswsSGMvLZXMNUmuViXCCZyYTzyMwtbu2/60001\nfwxW7UVc30a8HTRHofPV9sOM27qG50U+tFRheWG/zBjzaA3EtXgoXMPnL0Q8rH7S\nzth2bXpdyse3/qIzrPFK37V66+fzUXrgy5+cZBU0HW0c/Qmjj+RIGB1W3xL1hMIj\nlziF4uZ9Sr9S82AwGG4jrF2rORMeEknLnj8cPsvGKLlVTPdpSV4H+3A8kuQcHBuH\n9JgqI0tgi6y4VXOFrCbf6sbM2qny7eZswq2lDi8ZZwh+1umKmn8FVGDGPZvWYKO5\nHoa8JoFtYvnFDhuwZZnwTVh0LCQJkKi498glTw09rLk5YfA=\n-----END CERTIFICATE-----","commonName":"C=US,O=Google\\, Inc,CN=Google Cloud SQL Server CA,dnQualifier=356496e5-f82c-401e-9b8e-486334538900","sha1Fingerprint":"42876efba5396c851ef20b093aa7aa91067f4a54","instance":"test-iid","createTime":"2024-10-21T18:44:34.534Z","expirationTime":"2034-10-19T18:45:34.534Z"},"ipAddresses":[{"type":"PRIMARY","ipAddress":"34.123.32.67"}],"region":"us-central1","databaseVersion":"POSTGRES_16","backendType":"SECOND_GEN","serverCaMode":"GOOGLE_MANAGED_INTERNAL_CA"}
+[debug] [2026-05-25T11:00:35.165Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:35.166Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:35.166Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:35.166Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:35.167Z] >>> [apiv2][query] POST https://sqladmin.googleapis.com/sql/v1beta4/projects/PROJECT_ID/instances/test-iid:generateEphemeralCert [none]
+[debug] [2026-05-25T11:00:35.167Z] >>> [apiv2][body] POST https://sqladmin.googleapis.com/sql/v1beta4/projects/PROJECT_ID/instances/test-iid:generateEphemeralCert {"public_key":"-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwlWdIKAVjFrBdZ3S/BQ0\nLAfLb9f5pZ7yHKISVM6pKNCgG/4Insws2StigbzdFcOsqSKMZjS0yd0lB7y/Bba/\nkTX+L0wfgr9JPBxLkRtar4gHxgorJRBNYBmxLBg6uq/JFvEKg2UAv1KkAw5mbDtY\nKekelm1PAbq1DwEM2bQnLSbp8XKZpMUoUAfTtjOgwHna2BsJlqkvx3OZ1jD3+JVn\nVkDtySmmyQ5aLSe3C7WnYCZgUDtAq14eYGpWDmg+CuUYWMXe9qNsANI5sqo75lf/\nSQ+AbIYHqYoMauNiiHITkwfEm3c76WYuPezOtNKvC6wzLY1XW30QwJCki1o08ceo\nowIDAQAB\n-----END PUBLIC KEY-----\n","access_token":"TOKEN"}
+[debug] [2026-05-25T11:00:35.712Z] <<< [apiv2][status] POST https://sqladmin.googleapis.com/sql/v1beta4/projects/PROJECT_ID/instances/test-iid:generateEphemeralCert 200
+[debug] [2026-05-25T11:00:35.713Z] <<< [apiv2][body] POST https://sqladmin.googleapis.com/sql/v1beta4/projects/PROJECT_ID/instances/test-iid:generateEphemeralCert {"ephemeralCert":{"kind":"sql#sslCert","certSerialNumber":"","cert":"-----BEGIN CERTIFICATE-----\nMIIEpzCCA4+gAwIBAgIET8Ra0TANBgkqhkiG9w0BAQsFADCBljEtMCsGA1UELhMk\nNWE2N2ZmOTItOTE3OC00MTkwLWJmNzEtZTBmYzJmODMzMDIyMUIwQAYDVQQDEzlH\nb29nbGUgQ2xvdWQgU1FMIFNpZ25pbmcgQ0EgZmlyLXN1cHBvcnQtdGVzdHByb2o6\ndGVzdC1paWQxFDASBgNVBAoTC0dvb2dsZSwgSW5jMQswCQYDVQQGEwJVUzAeFw0y\nNjA1MjUxMDU5MzVaFw0yNjA1MjUxMjAwMzVaMDsxFjAUBgNVBAMTDWNsb3Vkc3Fs\nLXVzZXIxFDASBgNVBAoTC0dvb2dsZSwgSW5jMQswCQYDVQQGEwJVUzCCASIwDQYJ\nKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMJVnSCgFYxawXWd0vwUNCwHy2/X+aWe\n8hyiElTOqSjQoBv+CJ7MLNkrYoG83RXDrKkijGY0tMndJQe8vwW2v5E1/i9MH4K/\nSTwcS5EbWq+IB8YKKyUQTWAZsSwYOrqvyRbxCoNlAL9SpAMOZmw7WCnpHpZtTwG6\ntQ8BDNm0Jy0m6fFymaTFKFAH07YzoMB52tgbCZapL8dzmdYw9/iVZ1ZA7ckppskO\nWi0ntwu1p2AmYFA7QKteHmBqVg5oPgrlGFjF3vajbADSObKqO+ZX/0kPgGyGB6mK\nDGrjYohyE5MHxJt3O+lmLj3szrTSrwusMy2NV1t9EMCQpItaNPHHqKMCAwEAAaOC\nAVUwggFRMAkGA1UdEwQCMAAwggFCBgNVHREEggE5MIIBNYEZYWxlamFuZHJvbWFy\nY29AZ29vZ2xlLmNvbaCCARYGAVWgggEPA4IBCwANAQAAABqCAnlhMjkuYTBBUXZQ\neUlPT29fd19TVjAzVXpEU2pCXzNlQkV4cnJpbGRXX3JTTy1hS3VsbTBRYm9PbDNf\nOTBYdVpkeVJrbEJERzlDbzJHQTBDRThEN2lTWWlZbU5aUFF0clBiZkNjS1Y0WkQ4\nRG92RWViUldmcGNlU3BnVHFkWTRtX2JkQTdPdVdORFV0UGNKZjFXUWxzdHQyUTBk\nbWV2SFZFVzRHanhJTFBTVkVvS3paclJfRHRYbzJLSlBaNHRzeHRlaWVkUVcwVTRT\nSTNtaE84c0xhQ2dZS0FXY1NBUlVTRlFIR1gyTWlwWXhjSVdfc2lwemlFR0xZd25Y\nck9BMDIxMTANBgkqhkiG9w0BAQsFAAOCAQEAjbIuAh+9KAsfNQfjjgDKl7C2OsHo\nEt2gfpL6Pnx6eQzJ9C2X7VOWn/cCCUeM7HDjf1vU8vW7c/PQnAmKq+I0hGU04BYG\nIdVqY/oaJRMEnRYdjPGbvdMuznhRuK6h0gL8Jloz3ETVCltcf2iIv6IhtPatCFIh\nkHIAZXubGmp1pZ3IFDyrfT9CCbaRn2b+34fgv2fVjWMMIwUvUttBgeP7Aghu20XL\nGIF9QE6cNWGTNPd8R58oOB2xwt1C2DDKkGMkjnOLZazyIGWw3rwYKDcz64EJ3YJO\n+vsl17XXS5CQ6+5thoR4hSRIcjJ5wAPA830NaHFWHy770beXfOIs/fUzJw==\n-----END CERTIFICATE-----"}}
+[debug] [2026-05-25T11:00:36.389Z] Logged in as USER@google.com
+[debug] [2026-05-25T11:00:36.389Z] > SELECT pg_get_userbyid(nspowner) 
+          FROM pg_namespace 
+          WHERE nspname = 'public';
+[debug] [2026-05-25T11:00:36.584Z] 
+[debug] [2026-05-25T11:00:36.584Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-05-25T11:00:36.584Z] > authorizing via signed-in user (USER@google.com)
+[debug] [2026-05-25T11:00:36.585Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:36.585Z] Checked if tokens are valid: true, expires at: 1779708788889
+[debug] [2026-05-25T11:00:36.585Z] >>> [apiv2][query] GET https://sqladmin.googleapis.com/v1/projects/PROJECT_ID/instances/test-iid [none]
+[debug] [2026-05-25T11:00:36.586Z] CloudSQLConnectorError: The connector was closed.
+    at CloudSQLInstance.close (/usr/local/lib/node_modules/firebase-tools/node_modules/@google-cloud/cloud-sql-connector/dist/cjs/cloud-sql-instance.js:259:32)
+    at Connector.close (/usr/local/lib/node_modules/firebase-tools/node_modules/@google-cloud/cloud-sql-connector/dist/cjs/connector.js:252:32)
+    at cleanUpFn (/usr/local/lib/node_modules/firebase-tools/lib/gcp/cloudsql/connect.js:70:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async execute (/usr/local/lib/node_modules/firebase-tools/lib/gcp/cloudsql/connect.js:91:5)
+    at async executeSqlCmdsAsIamUser (/usr/local/lib/node_modules/firebase-tools/lib/gcp/cloudsql/connect.js:98:12)
+    at async getSchemaMetadata (/usr/local/lib/node_modules/firebase-tools/lib/gcp/cloudsql/permissionsSetup.js:139:31)
+    at async setupSchemaIfNecessary (/usr/local/lib/node_modules/firebase-tools/lib/dataconnect/schemaMigration.js:31:28)
+    at async migrateSchema (/usr/local/lib/node_modules/firebase-tools/lib/dataconnect/schemaMigration.js:137:5)
+    at async default_1 (/usr/local/lib/node_modules/firebase-tools/lib/deploy/dataconnect/release.js:53:9)
+[error] 
+[error] Error: An unexpected error has occurred.
